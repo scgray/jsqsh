@@ -27,15 +27,16 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.1</version>
+        <!-- Versione ereditata dal pluginManagement del parent.
+             source/target 1.7 rimossi: javac >= JDK 20 rifiuta release inferiori a 8.
+             Allineato a release 11 come jsqsh-core. -->
         <configuration>
-          <source>1.7</source>
-          <target>1.7</target>
+          <release>11</release>
         </configuration>
       </plugin>
       <plugin>
         <artifactId>maven-assembly-plugin</artifactId>
-        <version>2.4</version>
+        <version>3.7.1</version>
         <configuration>
           <descriptors>
             <descriptor>assembly.xml</descriptor>
